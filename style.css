@@ -1,0 +1,13 @@
+.gameBoard {
+  display: grid;
+}
+
+.gameBoard img {
+  border: solid 2px black;
+  margin: 5px;
+  width: 10rem;
+}
+
+#currentPlayer {
+  font-size: 3rem;
+}
